@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si utilizas este proyecto, cita el repositorio y la versión consultada."
+title: "Carnaval de Rua de São Paulo (2025): subsídios, desfiles y denuncias"
+authors:
+  - family-names: Gómez
+    given-names: Camila Alejandra Paz
+  - family-names: Chuquimia Paco
+    given-names: Angel Mikhail
+repository-code: "https://github.com/AngelitoMikhailC/blocos-rd-sao-paulo"

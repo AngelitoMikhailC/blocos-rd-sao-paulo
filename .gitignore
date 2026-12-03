@@ -1,0 +1,25 @@
+# Microdatos y archivos administrativos (no subir al repositorio público)
+data/
+datos/
+raw/
+processed/
+procesados/
+*.xlsx
+*.xls
+*.parquet
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.kmz
+*.kml
+
+# Archivos locales y temporales
+.env
+.env.*
+*.crdownload
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
